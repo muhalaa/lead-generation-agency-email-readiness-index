@@ -1,0 +1,260 @@
+agency,domain,grade,dmarc_policy,spf_all,mx_provider,dkim_found,bimi,mta_sts,why_not_a,checked
+"Abstrakt","abstraktmg.com",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"Achivix","achivix.com",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"Acquirent","acquirent.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Afrishore BPO","afrishorebpo.com",A,reject,-all,microsoft,yes,"no","yes, mode enforce","",2026-12-09
+"Alchemis","alchemis.co.uk",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"Alphoric","alphoric.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Architecture of Sales","architectureofsales.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Arvani Media","arvani-media.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Atlantic Growth Solutions","atlanticgrowthsolutions.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Belkins","belkins.io",A,reject,~all,google,yes,"yes, with certificate","yes, mode testing","",2026-12-09
+"Beyond Codes Inc.","beyondcodes.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Blend B2B","blendb2b.com",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"Brandwoven - Leading Amazon Agency for Premium Brands","gobrandwoven.com",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"CallZent","callzent.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"CanadaDirect","canadadirect.ca",A,quarantine,~all,microsoft,yes,"no","no","",2026-12-09
+"Casbeg","casbeg.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Ciente","ciente.io",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"CloudTask","cloudtask.com",A,quarantine,~all,google,yes,"yes, with certificate","no","",2026-12-09
+"Corecentrix Business Solutions","corecentrixbusinesssolutions.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Curvearro","curvearro.com",A,reject,~all,other,yes,"no","no","",2026-12-09
+"Dalerio Consulting","dalerioconsulting.com",A,quarantine,~all,other,yes,"no","no","",2026-12-09
+"Danish Lead Co.","danishleadco.io",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Data marketers group","datamarketersgroup.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Datarob","datarob.com",A,reject,~all,google,yes,"yes","no","",2026-12-09
+"demandDrive","demanddrive.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"DemandZEN","demandzen.com",A,reject,-all,google,yes,"yes","yes, mode enforce","",2026-12-09
+"Direct Objective Consulting","directobjective.ca",A,reject,-all,other,yes,"no","no","",2026-12-09
+"DMT Business Development","dmtcorp.io",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Excelerate360 Ltd","excelerate360.com",A,reject,~all,google,yes,"no","yes, mode testing","",2026-12-09
+"Execo","execo.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Expand In Asia","expandin.asia",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"ExpertCallers","expertcallers.com",A,quarantine,~all,other,not found,"no","no","",2026-12-09
+"FiveRings Marketing","fiveringsmarketing.com",A,quarantine,-all,google,yes,"yes","no","",2026-12-09
+"Franchise Marketing Systems","fmsfranchise.com",A,reject,-all,microsoft,yes,"yes","no","",2026-12-09
+"Funel","funel.io",A,reject,~all,google,yes,"yes","no","",2026-12-09
+"FunnL","funnl.us",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"GLO","generateleads.online",A,reject,-all,google,yes,"no","no","",2026-12-09
+"Helpware","helpware.com",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"ICCS Digx","iccsdigx.com",A,reject,-all,microsoft,not found,"no","no","",2026-12-09
+"Inside Sales Solutions","isaless.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Instant Solution","instantsolution.tech",A,quarantine,-all,self,not found,"no","no","",2026-12-09
+"IT Smart Solutions","it-smrt.com",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"JumpCrew","jumpcrew.com",A,quarantine,-all,microsoft,yes,"no","yes, mode testing","",2026-12-09
+"KERYAR","keryar.com",A,quarantine,~all,other,not found,"no","no","",2026-12-09
+"Leadium","leadium.com; leadium.io",A,reject,~all,google,yes,"no","no","",2026-12-09
+"LevelUp Leads","levelupleads.io",A,reject,~all,google,yes,"no","no","",2026-12-09
+"LinkSolution","linksolution.com.ar",A,quarantine,~all,microsoft,yes,"no","no","",2026-12-09
+"Martal Group","martal.ca",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"MattsenKumar LLC","mattsenkumar.com",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"memoryBlue","memoryblue.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Mindracer Consulting","mindracerconsulting.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Ministry of Innovation","ministryofinnovation.co.uk",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"Modern Inbound","moderninbound.com",A,reject,~all,google,yes,"yes","no","",2026-12-09
+"MoreMeetings.com","moremeetings.com",A,reject,~all,google,yes,"yes","no","",2026-12-09
+"Munzai Solutions","munzaisolutions.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"MyOutDesk","myoutdesk.com",A,quarantine,~all,proofpoint,yes,"no","no","",2026-12-09
+"Northern Lights Technology Development","nltd.com",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"OneAway","oneaway.io",A,quarantine,-all,google,yes,"no","yes, mode testing","",2026-12-09
+"Only B2B","only-b2b.com",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"Operatix","operatix.net",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Opus Growth Partners","opusgrowthpartners.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Outbound System","outboundsystem.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Outboundwell","outboundwell.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Pay Per Appointment","payperappointment.co.uk",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Pearl Lemon","pearllemon.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Penbrothers","penbrothers.com",A,reject,-all,google,yes,"no","no","",2026-12-09
+"Prialto","prialto.com",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"Purple Sales","mypurplesales.com",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"Quandatum","quandatum.ai",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Quantanite","quantanite.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Remote Team Solutions","remoteteamsolutions.com",A,quarantine,~all,microsoft,yes,"no","no","",2026-12-09
+"ReplyLead","replylead.com",A,quarantine,~all,microsoft,yes,"no","no","",2026-12-09
+"Respect.Studio","respect.studio",A,reject,~all,google,yes,"no","no","",2026-12-09
+"S2M-group","s2m-group.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Sales Hive","saleshive.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Sales.co","sales.co",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"SalesAR","salesar.io",A,reject,~all,google,yes,"no","no","",2026-12-09
+"SalesHype","saleshype.co.uk",A,reject,~all,google,yes,"yes","no","",2026-12-09
+"Scaling Labs","scaling-labs.co",A,reject,~all,google,not found,"no","no","",2026-12-09
+"Sentrama","sentrama.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Shepherd Love","shepherd-love.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Social Bloom","socialbloom.io",A,quarantine,-all,google,yes,"no","no","",2026-12-09
+"Solved Puzzle","solvedpuzzle.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Stamina","staminasales.net",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Startupr","startupr.xyz",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Stone Haven Capital Group","stonehaven.capital",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Structsales","structsales.se",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Superhuman Prospecting","superhumanprospecting.com",A,reject,~all,google,yes,"no","no","",2026-12-09
+"Task Virtual","taskvirtual.com",A,quarantine,~all,self,yes,"no","no","",2026-12-09
+"TBFiles","tbfiles.com",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"TechLoom Global","techloomglobal.com",A,quarantine,~all,proofpoint,yes,"no","no","",2026-12-09
+"Televerde","televerde.com",A,quarantine,~all,other,yes,"no","no","",2026-12-09
+"The AI Edit","theaiedit.ai",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"Toucan","toucantelemarketing.co.uk",A,reject,-all,microsoft,yes,"no","no","",2026-12-09
+"Uassist.ME","uassistme.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"UnboundB2B","unboundb2b.com",A,reject,~all,microsoft,yes,"no","no","",2026-12-09
+"Unstuck Agency","unstuck-agency.com",A,quarantine,~all,google,yes,"no","no","",2026-12-09
+"Ver-A-Fast","verafast.com",A,quarantine,~all,microsoft,yes,"no","no","",2026-12-09
+"Viaante Business Solutions","viaante.com",A,quarantine,-all,microsoft,yes,"no","no","",2026-12-09
+"Viacon Marketing & Technologies","viacon.io",A,quarantine,~all,microsoft,yes,"no","no","",2026-12-09
+"Virtual Sales Limited","virtual-sales.com",A,quarantine,~all,microsoft,yes,"no","yes, policy file not read","",2026-12-09
+"Votiko Solutions","votiko.com",A,reject,~all,google,not found,"no","no","",2026-12-09
+"Whistle","whistle.ltd",A,quarantine,-all,google,yes,"no","no","",2026-12-09
+"1840 & Company","1840andco.com",B,quarantine,~all,google,yes,"no","no","sp=none: mail claiming to come from a subdomain of 1840andco.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"A-SALES AB","a-sales.co",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Abacus Cambridge Partners","abacuscambridge.com",B,none,-all,microsoft,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"AcquireX","acquirex.io",B,none,~all,google,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Addlium","addlium.com",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Again Again Agency","againagain.agency",B,none,~all,other,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Agency Booked","agencybooked.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Anevo","anevo.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"AnswerConnect","answerconnect.com",B,none,-all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Answering Legal","answeringlegal.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Authentic Agency","authenticagency.ca",B,none,~all,google,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Bewage Technologies","bewage.com",B,none,~all,other,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Bibby Consulting Group","bibbyconsultinggroup.com.au",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"BPO Hive LLC","bpohive.com",B,none,~all,google,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Brandwise","brandwise.in",B,none,~all,google,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Call Point Business Solutions Ltd.","callpointbusinesssolutions.com",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Callbox","callboxinc.com",B,reject,~all,google,yes,"no","no","pct=10: the policy covers only 10% of mail that fails.",2026-12-09
+"CallingAgency","callingagency.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"ClearPath Automation Services","clearpathautomationservices.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Clever Digital Marketing","cleverdigitalmarketing.ca",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"ClientCurve","clientcurve.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"COLD CALL CREW (SMC-PRIVATE) LIMITED","coldcallcrew.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Coldmailer","coldmailer.ai",B,none,~all,other,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"ContactPoint 360","contactpoint360.com",B,none,-all,microsoft,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Crook & Associates","slcrook.com",B,none,-all,microsoft,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Crowd Box Pty Ltd","crowdbox.com.au",B,none,-all,microsoft,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Curral","curral.london",B,none,-all,microsoft,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Customer Umbrella","customerumbrella.com",B,quarantine,~all,google,yes,"no","no","pct=25: the policy covers only 25% of mail that fails.",2026-12-09
+"Daily Medicare Leads","dailymedicareleads.com",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"DevCommX","devcommx.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"DialAmerica","dialamerica.com",B,none,-all,microsoft,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Digital Aquarian","digitalaquarian.com",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Digital Quester","digitalquester.com",B,none,-all,microsoft,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Division50","division50.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"EBQ","ebq.com",B,quarantine,~all,google,yes,"no","no","sp=none: mail claiming to come from a subdomain of ebq.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Emvia CX","emvia.cx",B,none,-all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Enshored","enshored.com",B,none,-all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Expansion Americas","expansionamericas.com",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"First Point Communications","firstpointco.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Flowd","flowd.co.uk",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Fontimedia","fontimedia.com",B,none,~all,google,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Fresa Technologies","fresatechnologies.com",B,none,-all,other,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Friday Solved","fridaysolved.co.uk",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Funnel Bakers","funnelbakers.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Fusion CX","fusioncx.com",B,reject,~all,microsoft,yes,"no","no","sp=none: mail claiming to come from a subdomain of fusioncx.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Fypion Marketing","fypionmarketing.com",B,none,-all,microsoft,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"GenSales","gensales.com",B,reject,~all,google,yes,"no","no","pct=25: the policy covers only 25% of mail that fails.",2026-12-09
+"GrowTech","growtech.co",B,quarantine,~all,google,yes,"no","no","pct=90: the policy covers only 90% of mail that fails. sp=none: mail claiming to come from a subdomain of growtech.co gets no policy, so the subdomains can be spoofed.",2026-12-09
+"GrowthFlare","growthflare.io",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"IdeasUnlimited","ideasunlimitedonline.com",B,none,-all,microsoft,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Illicium","illicium.com.au",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Impactable","impactable.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Insource Leads","insourceleads.com",B,none,-all,microsoft,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"IntentSignal","intentsignal.ai",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"InterComs Global Outsourcing Solutions Corporation","intercoms.ph",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"IT Telemarketing Services","itts.uk.com",B,quarantine,-all,google,yes,"no","no","DNS lookups: about 13, over the limit of 10 in RFC 7208. Receivers that count the same way return an error, and SPF fails for any message not matched before the limit. This count is an estimate.",2026-12-09
+"JKD Agency","jkdagency.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"JMS Elite","jmselite.com",B,none,-all,microsoft,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Jump Zebra","jumpzebra.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"JumpLead","jumplead.io",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"KeyOutreach","keyoutreach.com",B,quarantine,~all,google,yes,"no","no","sp=none: mail claiming to come from a subdomain of keyoutreach.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Kipplo","kipplo.com",B,reject,-all,self,yes,"no","no","DNS lookups: about 12, over the limit of 10 in RFC 7208. Receivers that count the same way return an error, and SPF fails for any message not matched before the limit. This count is an estimate.",2026-12-09
+"Konnect BPO","konnectbpo.lk",B,none,~all,other,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Launch Leads","launchleads.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Lead Gen Dept.","leadgendept.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Lead Gen Guys","leadgenguys.com.au",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"LeadConneqt","leadconneqt.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"LeadHaste","leadhaste.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Leading Solution","ld-solution.com",B,reject,-all,google,yes,"yes","no","pct=50: the policy covers only 50% of mail that fails.",2026-12-09
+"Leads at Scale","leadsatscale.com",B,none,-all,microsoft,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Leads Monky","leadsmonky.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"LeadStrategus","leadstrategus.com",B,none,-all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"LeadVales","leadvales.com",B,none,~all,microsoft,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Lunas Consulting","lunas.consulting",B,none,-all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"MarKam Solutions","markamsolutions.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Mercatus","mercatusoutsourcing.com",B,quarantine,~all,google,yes,"no","no","sp=none: mail claiming to come from a subdomain of mercatusoutsourcing.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Meta leads","metaleads.in",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"MindTech B2B","mindtechb2b.com",B,none,-all,microsoft,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"MKC Agency","mkcagency.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"ModumUp - Innovative B2B GTM Agency","modumup.com",B,none,-all,microsoft,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"MSGA","msga.pro",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Mutare","mutare.io",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Newton Fox","newtonfoxbds.com",B,none,-all,microsoft,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"One Voice Solutions","onevoicesolutions.com",B,none,~all,google,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Outbound Republic","outboundrepublic.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Outbound Sales Pro","outboundsalespro.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Outsource and Save","outsourceandsave.com",B,none,~all,google,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Pearl Lemon Leads","pearllemonleads.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Peoplr","peoplr.io",B,none,~all,google,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Pexly","pexly.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Pipeful","pipeful.io",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Professional Communications Network","pcnanswers.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"ProfitPath Growth Partners","profitpathgrowthpartners.com",B,none,~all,proofpoint,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"ProspectOut","prospectout.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Quadra Digital Solutions","quadradigitalsolutions.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Qualfon","qualfon.com",B,quarantine,-all,microsoft,yes,"no","no","sp=none: mail claiming to come from a subdomain of qualfon.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Reexia Limited","reexia.co.uk",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Remote CoWorker","remotecoworker.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Remote Raven","hireremoteraven.com",B,none,-all,microsoft,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"RemoteReps","remotereps.com",B,quarantine,-all,google,yes,"no","no","pct=90: the policy covers only 90% of mail that fails. sp=none: mail claiming to come from a subdomain of remotereps.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Rept","rept.co",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Rev-Empire","rev-empire.com",B,none,~all,other,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"RevenueFlow","revenueflow.com",B,none,~all,google,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Revolute X Digital","revolutexdigital.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Salaria Sales Solutions","salariasales.com",B,quarantine,-all,google,yes,"no","no","pct=10: the policy covers only 10% of mail that fails.",2026-12-09
+"Sales Generation Services","salesgenerationservices.com",B,none,~all,self,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"SalesCaptain","salescaptain.io",B,quarantine,~all,google,yes,"no","no","pct=90: the policy covers only 90% of mail that fails. sp=none: mail claiming to come from a subdomain of salescaptain.io gets no policy, so the subdomains can be spoofed.",2026-12-09
+"SalesGent","salesgent.co",B,quarantine,~all,google,yes,"no","no","pct=90: the policy covers only 90% of mail that fails. sp=none: mail claiming to come from a subdomain of salesgent.co gets no policy, so the subdomains can be spoofed.",2026-12-09
+"SalesHoney","saleshoney.io",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"SalesPro Leads","salesproleads.com",B,quarantine,~all,other,not found,"no","no","sp=none: mail claiming to come from a subdomain of salesproleads.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"SalesRoads","salesroads.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"ScaliQ","scaliq.ai",B,none,~all,google,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Select VoiceCom","selectvoicecom.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Set2Close","set2close.io",B,none,-all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Shopex","shopexagency.com",B,none,-all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Siete","wearesiete.com",B,quarantine,~all,google,yes,"no","no","pct=25: the policy covers only 25% of mail that fails.",2026-12-09
+"Silver Bell Group","silverbellgroup.com",B,none,~all,other,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"SixEleven Global Services and Solutions, Inc.","sixelevenbpo.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"SkyTech Global","skytechbpo.com",B,none,~all,other,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Smith.ai","smith.ai",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Sopro","sopro.io",B,none,~all,google,yes,"yes","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Sparklead","sparklead.io",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"SPLACE BPO","splacebpo.com",B,none,~all,google,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"SRG ASIA PACIFIC","srgasia.com.my",B,none,~all,other,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"SS Support Network","sssupportnetwork.llc",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Stealth Agents","stealthagents.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"TANDA Digital","tanda.digital",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Tasks Expert- A Virtual Assistant Company","tasksexpert.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"TDCX","tdcx.com",B,quarantine,-all,microsoft,yes,"no","no","DNS lookups: about 18, over the limit of 10 in RFC 7208. Receivers that count the same way return an error, and SPF fails for any message not matched before the limit. This count is an estimate.",2026-12-09
+"Technosys IT Management Pvt. Ltd.","technosysmanagement.com",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Telecom, Inc.","telecominc.com",B,quarantine,-all,other,yes,"no","no","sp=none: mail claiming to come from a subdomain of telecominc.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"TeleNet Marketing Solutions","telenetmarketing.com",B,none,-all,microsoft,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"TelTalk","teltalk.net",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"The Hour.co","thehour.co",B,none,~all,other,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"The Sales Factory","thesalesfactory.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"TopLead","toplead.io",B,quarantine,-all,microsoft,yes,"no","no","sp=none: mail claiming to come from a subdomain of toplead.io gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Tow marketing Pro","towmarketingpro.digital",B,none,~all,other,not found,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Treemont Consulting","treemontconsulting.com",B,quarantine,~all,google,yes,"no","no","pct=90: the policy covers only 90% of mail that fails. sp=none: mail claiming to come from a subdomain of treemontconsulting.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"UltB.io - Ultimate B2B Growth Partner","ultb.io",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Unity Communications","unity-connect.com",B,none,~all,microsoft,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Upcall","upcall.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Upstream BPO","upstreambpo.com",B,reject,-all,microsoft,yes,"no","no","sp=none: mail claiming to come from a subdomain of upstreambpo.com gets no policy, so the subdomains can be spoofed.",2026-12-09
+"Uptown Creation","uptown.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"VA Connect","virtualassistantza.com",B,none,~all,other,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"VA Horizon","vahorizon.site",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"VA Masters","vamasters.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Vantage Market & Digital Solutions LLC","vmarket.digital",B,none,-all,other,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Verbatim Virtual Receptionists","verbatim-cc.co.uk",B,quarantine,~all,other,yes,"no","no","DNS lookups: about 13, over the limit of 10 in RFC 7208. Receivers that count the same way return an error, and SPF fails for any message not matched before the limit. This count is an estimate.",2026-12-09
+"Visionary Solutions Inc.","visionarysolutionsinc.com",B,quarantine,~all,google,yes,"no","no","DNS lookups: about 11, over the limit of 10 in RFC 7208. Receivers that count the same way return an error, and SPF fails for any message not matched before the limit. This count is an estimate.",2026-12-09
+"VLBPO","vlbpo.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Voyageur Group","voyageurgroup.co",B,none,~all,other,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Vrand","vrand.biz",B,quarantine,~all,google,yes,"no","no","pct=25: the policy covers only 25% of mail that fails.",2026-12-09
+"Vserve Ebusiness Solutions","vservesolution.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"vsynergize","vsynergize.com",B,none,~all,google,yes,"no","no","Policy p=none with no rua= address. The record asks receivers to do nothing and sends you no reports.",2026-12-09
+"Wing Assistant","wingassistant.com",B,none,-all,google,not found,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09
+"Wise Roots Marketing Agency","wiserootsllc.com",B,none,~all,google,yes,"no","no","Policy p=none: receivers are asked to do nothing with mail that fails. Reports are on, so you can see what fails.",2026-12-09

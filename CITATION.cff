@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to the canonical page."
+type: dataset
+title: "Lead Generation Agency Email Readiness Index, 2026-12"
+abstract: "Email security setup (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 348 B2B lead generation, cold email, appointment setting and SDR outsourcing agency domains, read from public DNS on 9 December 2026 and graded A to F. Totals by size, country and source for every domain; only agencies graded A or B are named."
+authors:
+  - name: "ROI Maximizer"
+    website: "https://roimaxi.com"
+version: "2026-12"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+url: "https://roimaxi.com/research/lead-generation-agency-email-readiness-index"
+repository: "https://github.com/muhalaa/lead-generation-agency-email-readiness-index"
+keywords:
+  - lead generation
+  - cold email
+  - email security
+  - DMARC
+  - SPF
+  - open data

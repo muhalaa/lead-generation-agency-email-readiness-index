@@ -1,0 +1,326 @@
+{
+  "profile": "data-package",
+  "name": "lead-generation-agency-email-readiness-index",
+  "title": "Lead Generation Agency Email Readiness Index, 2026-12",
+  "version": "2026-12",
+  "created": "2026-12-11",
+  "homepage": "https://roimaxi.com/research/lead-generation-agency-email-readiness-index",
+  "description": "Email security setup (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 348 B2B lead generation agency domains, read from public DNS on 9 December 2026 and graded A to F. Totals for every domain; only agencies graded A or B are named. By ROI Maximizer. Canonical page: https://roimaxi.com/research/lead-generation-agency-email-readiness-index",
+  "keywords": [
+    "dataset",
+    "lead-generation",
+    "cold-email",
+    "email-security",
+    "dmarc",
+    "spf",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "ROI Maximizer",
+      "path": "https://roimaxi.com",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clutch category pages: lead generation, appointment setting, sales outsourcing (read 2026-12-09)",
+      "path": "https://clutch.co"
+    },
+    {
+      "title": "GoodFirms lead generation category (read 2026-12-09)",
+      "path": "https://www.goodfirms.co"
+    },
+    {
+      "title": "Agencies roimaxi.com pages link to as lead generation providers",
+      "path": "https://roimaxi.com"
+    },
+    {
+      "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback), read 2026-12-09"
+    }
+  ],
+  "resources": [
+    {
+      "name": "lead-generation-agency-email-readiness-aggregates",
+      "path": "data/lead-generation-agency-email-readiness-aggregates.csv",
+      "title": "Lead generation agency email readiness: totals by size, country and source, 2026-12",
+      "description": "Aggregates for 348 graded agency domains; no agency named. Shares are of graded domains.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2378,
+      "hash": "sha256:1d5a31d4f6c4c87b795268dc6c16cbc7ed8b1381d1ddb27dc843a47fd31eb7e0",
+      "sources": [
+        {
+          "title": "Clutch category pages: lead generation, appointment setting, sales outsourcing (read 2026-12-09)",
+          "path": "https://clutch.co"
+        },
+        {
+          "title": "GoodFirms lead generation category (read 2026-12-09)",
+          "path": "https://www.goodfirms.co"
+        },
+        {
+          "title": "Agencies roimaxi.com pages link to as lead generation providers",
+          "path": "https://roimaxi.com"
+        },
+        {
+          "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback), read 2026-12-09"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "all, size, country or source"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Group label"
+          },
+          {
+            "name": "agencies",
+            "type": "integer",
+            "description": "Agency domains in the group"
+          },
+          {
+            "name": "graded",
+            "type": "integer",
+            "description": "Domains graded"
+          },
+          {
+            "name": "grade_a",
+            "type": "integer"
+          },
+          {
+            "name": "grade_b",
+            "type": "integer"
+          },
+          {
+            "name": "grade_c",
+            "type": "integer"
+          },
+          {
+            "name": "grade_d",
+            "type": "integer"
+          },
+          {
+            "name": "grade_f",
+            "type": "integer"
+          },
+          {
+            "name": "grade_a_or_b_pct",
+            "type": "number"
+          },
+          {
+            "name": "grade_d_or_f_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_reject",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_quarantine",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_enforcing_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_none",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_none_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_missing",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_missing_pct",
+            "type": "number"
+          },
+          {
+            "name": "spf_missing",
+            "type": "integer"
+          },
+          {
+            "name": "spf_multiple",
+            "type": "integer"
+          },
+          {
+            "name": "spf_over_10_lookups",
+            "type": "integer"
+          },
+          {
+            "name": "spf_any_error",
+            "type": "integer"
+          },
+          {
+            "name": "spf_any_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "dkim_found_pct",
+            "type": "number"
+          },
+          {
+            "name": "bimi",
+            "type": "integer"
+          },
+          {
+            "name": "mta_sts",
+            "type": "integer"
+          },
+          {
+            "name": "mta_sts_enforce",
+            "type": "integer"
+          },
+          {
+            "name": "tls_rpt",
+            "type": "integer"
+          },
+          {
+            "name": "mx_google",
+            "type": "integer"
+          },
+          {
+            "name": "mx_microsoft",
+            "type": "integer"
+          },
+          {
+            "name": "mx_other",
+            "type": "integer"
+          },
+          {
+            "name": "mx_none",
+            "type": "integer"
+          },
+          {
+            "name": "fewer_than_20_graded",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "lead-generation-agency-email-readiness-a-b",
+      "path": "data/lead-generation-agency-email-readiness-a-b.csv",
+      "title": "Lead generation agencies graded A or B, 2026-12",
+      "description": "The 259 agencies (260 domains) graded A or B, records read 2026-12-09. Agencies graded C, D or F are not named.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 39816,
+      "hash": "sha256:b6ff6a46b480a238f708fc1a5bbcbea7bdc216cc6ad94bad5faee024fead0f26",
+      "sources": [
+        {
+          "title": "Clutch category pages: lead generation, appointment setting, sales outsourcing (read 2026-12-09)",
+          "path": "https://clutch.co"
+        },
+        {
+          "title": "GoodFirms lead generation category (read 2026-12-09)",
+          "path": "https://www.goodfirms.co"
+        },
+        {
+          "title": "Agencies roimaxi.com pages link to as lead generation providers",
+          "path": "https://roimaxi.com"
+        },
+        {
+          "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback), read 2026-12-09"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "agency",
+            "type": "string",
+            "description": "Agency name"
+          },
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "Main web domain checked (an agency on two domains lists both, separated by '; ')"
+          },
+          {
+            "name": "grade",
+            "type": "string",
+            "description": "A or B (only A and B are named)"
+          },
+          {
+            "name": "dmarc_policy",
+            "type": "string",
+            "description": "DMARC p= value"
+          },
+          {
+            "name": "spf_all",
+            "type": "string",
+            "description": "How the SPF record ends"
+          },
+          {
+            "name": "mx_provider",
+            "type": "string",
+            "description": "Inbound mail provider inferred from MX host names"
+          },
+          {
+            "name": "dkim_found",
+            "type": "string",
+            "description": "yes, or 'not found' on 10 common selectors (lower bound)"
+          },
+          {
+            "name": "bimi",
+            "type": "string",
+            "description": "BIMI record at default._bimi"
+          },
+          {
+            "name": "mta_sts",
+            "type": "string",
+            "description": "MTA-STS record and mode"
+          },
+          {
+            "name": "why_not_a",
+            "type": "string",
+            "description": "For a B, the setting that kept it from an A"
+          },
+          {
+            "name": "checked",
+            "type": "date",
+            "description": "Date the records were read"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
